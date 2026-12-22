@@ -19,7 +19,7 @@ test('каталог: 11 моделей, у всех подтверждённа�
   for (const product of PRODUCTS) {
     assert.equal(product.currency, 'RUB');
     assert.ok(product.price > 0);
-    assert.match(product.image, /^\/images\/[a-z0-9-]+\.jpg$/);
+    assert.match(product.image, /^images\/[a-z0-9-]+\.jpg$/);
     assert.match(product.priceUrl, /^https:\/\/moskva\.beeline\.ru\/shop\/details\//);
     assert.equal(product.specs.length, 8);
     assert.ok(product.imageNote === undefined || product.imageNote.length > 0);

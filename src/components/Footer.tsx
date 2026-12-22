@@ -11,7 +11,7 @@ export function Footer({ onNavigate }: FooterProps) {
       <div className="container footer-grid">
         <div className="footer-brand">
           <a className="logo" href="#/" aria-label="Мобильник — на главную" onClick={() => onNavigate('home')}>
-            <img src="/favicon.svg" alt="" width="36" height="36" />
+            <img src="favicon.svg" alt="" width="36" height="36" />
             <span className="logo-word">Мобильник</span>
           </a>
           <p>
